@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-latent-residue-cleaner"
+description = "Latent Residue Cleaner — a ComfyUI node that removes diffusion noise residue from AI-generated images using GPU-accelerated guided, bilateral, flat snap, and hue snap filters"
+version = "1.0.0"
+license = {file = "LICENSE"}
+
+[project.urls]
+Repository = "https://github.com/L33chKing/ComfyUI_LatentResidueCleaner"
+
+[tool.comfy]
+PublisherId = "leechking"
+DisplayName = "Latent Residue Cleaner"
+Icon = ""
+includes = []
